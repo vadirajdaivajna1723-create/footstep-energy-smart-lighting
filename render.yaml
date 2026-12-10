@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: footstep-lighting-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_MODE
+        value: SIMULATED_DEMO_DATA
+      - key: STEP_ENERGY_MJ
+        value: "5"
+      - key: CORS_ORIGIN
+        sync: false
+      - key: DATABASE_URL
+        sync: false
