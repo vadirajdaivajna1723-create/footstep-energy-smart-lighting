@@ -89,12 +89,7 @@ export default function AboutFutureScopeSection() {
           <div>
             <strong style={{ color: 'var(--cream-100)' }}>
               Footstep Energy-Based Smart Lighting System
-            </strong>{' '}
-            · College Engineering Project Prototype
-          </div>
-          <div>
-            Full-stack interactive demonstration · All dashboard values are{' '}
-            <span style={{ color: '#fde68a', fontWeight: 600 }}>SIMULATED DEMO DATA</span>
+            </strong>
           </div>
         </div>
       </footer>
