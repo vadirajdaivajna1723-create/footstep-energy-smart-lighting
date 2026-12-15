@@ -26,7 +26,6 @@ export default function Navbar() {
           </span>
           <span>
             PiezoStep<span style={{ color: '#fde68a' }}>Lighting</span>
-            <span className="brand-sub">College Engineering Prototype</span>
           </span>
         </a>
 
